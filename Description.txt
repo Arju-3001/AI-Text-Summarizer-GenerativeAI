@@ -1,0 +1,1 @@
+Built a transformer-based AI text summarization system using NLP and Generative AI concepts. Applied text preprocessing and tokenization techniques and generated concise summaries with transformer models while evaluating performance using ROUGE metrics.
